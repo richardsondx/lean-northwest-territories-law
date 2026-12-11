@@ -1,19 +1,19 @@
-# Source reproduction terms
+# GNWT legislative material: source terms
 
-Source: Government of New Brunswick, King's Printer, [Copyright and Disclaimer](https://www2.gnb.ca/content/gnb/en/departments/public-safety/attorney-general/content/acts_regulations/content/disclaimer_and_copyright.html), checked 2026-12-11. The [laws.gnb.ca legislation site](https://laws.gnb.ca/) links to this notice as the King's Printer disclaimer and copyright notice.
+Source: Government of the Northwest Territories, Department of Justice, Legislation Division, [Legislation and Legislative Publications](https://www.justice.gov.nt.ca/en/legislation/) (accessed 2026-12-11). The legacy browse URL supplied in the project brief, https://justice.gov.nt.ca/en/browse/laws-and-legislation, did not resolve during this run; the GNWT's current legislation page is at the URL above.
 
-The notice states:
+## Copyright Notice (exact text)
 
-> The Crown in right of the Province of New Brunswick, as represented by the King’s Printer for the Province holds, in addition to certain prerogative rights, copyright in New Brunswick Acts and regulations.
+> The legislative material in the consolidations may be used for a non-commercial purpose without seeking permission, provided that it is accurately reproduced and includes an acknowledgment of the Government of the Northwest Territories as its source. Reproduction of the legislative material is permitted, in whole or in part, and by any means.
 
-For non-commercial use it allows reproduction without charge or permission for personal, educational, study, research, legal proceedings, or legal advice, with due diligence as to accuracy.
+This notice permits the planned non-commercial, attributed public repository. Generated structure and reference data must accurately reflect the source material. This repository is not an official source and must not imply endorsement by the GNWT.
 
-For commercial use, the notice grants a non-exclusive licence, without charge or further permission, for any lawful commercial purpose. It permits reproducing, using, copying, publishing, and making Acts and regulations available by any means, in whole or in part; changing their medium or format without altering original content; and including any or all portions in a product or application. It also expressly subjects “any materials derived therefrom” to the listed conditions. Those conditions require due diligence, no representation as official or endorsed/affiliated, and inclusion of the notice below at least once in any publication/product/application containing a reproduction or derived material.
+## Disclaimer (exact source wording)
 
-Required notice (preserved verbatim):
+> The consolidations have been prepared for convenience of reference only, and are not an official statement of the law. Users should note that the Government of the Northwest Territories assumes no responsibility for the accuracy or reliability of the contents of the consolidations.
 
-> The Crown in right of the Province of New Brunswick retains title to all rights, including copyright, in New Brunswick Acts and regulations and assumes no responsibility for the accuracy, reliability or currency of this unofficial reproduction or any materials derived therefrom. The official New Brunswick Acts and regulations can be found on the Province’s website: https://www2.gnb.ca/content/gnb/en/departments/public-safety/attorney-general/content/acts_regulations.html
+The page further states that consolidations are updated monthly and may not be the most current version, and that changes to regulations are published in the Northwest Territories Gazette. It identifies the Revised Statutes of the Northwest Territories, 1988 and annual statute volumes as authoritative statutory text sources, and the Revised Regulations of the Northwest Territories, 1990 and Part II of the Northwest Territories Gazette as authoritative regulation sources.
 
-The same page states that the King’s Printer is not responsible for the accuracy, reliability, or currency of legislation provided by another source, and that where consolidated legislation conflicts with original legislation in an annual volume, the annual volume prevails to the extent of the inconsistency.
+## Project acknowledgement
 
-The project will use the official material carefully, retain provenance, and make no claim that generated files are official. The notice above will also appear in the README.
+The source for any legislative structure or reference data in this repository is the Government of the Northwest Territories, Department of Justice, Legislation Division. The generated material is unofficial and for non-commercial research use. Consult the official legislation and authoritative sources for legal use.

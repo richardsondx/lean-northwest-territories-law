@@ -1,6 +1,6 @@
 import Lake
 open Lake DSL
 
-package «lean-new-brunswick-law» where
+package «lean-northwest-territories-law» where
 
-lean_lib NewBrunswickLaw
+lean_lib NorthwestTerritoriesLaw

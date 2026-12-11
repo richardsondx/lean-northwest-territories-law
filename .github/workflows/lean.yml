@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1
         with:
-          build-args: NewBrunswickLaw
+          build-args: NorthwestTerritoriesLaw
       - name: Reject prohibited proof escapes
         run: |
           if grep -R -n -E '\bsorry\b|native_decide' --include='*.lean' .; then
