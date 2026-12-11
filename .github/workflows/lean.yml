@@ -21,6 +21,14 @@ jobs:
         run: python3 tools/verify_positions.py
       - name: Check generated dangling-reference proofs sequentially
         run: python3 tools/check_shards.py
+      - name: Upload sequential shard diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sequential-shard-build-log
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
       - name: Reject prohibited proof escapes
         run: |
           if grep -R -n -E '\bsorry\b|native_decide' --include='*.lean' .; then
