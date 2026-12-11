@@ -2,7 +2,7 @@
   "slug": "lean-northwest-territories-law",
   "repo": "https://github.com/richardsondx/lean-northwest-territories-law",
   "claimIssue": "https://github.com/richardsondx/lean-canadian-law/issues/250",
-  "buildState": "complete; all generated instrument and proof shards pass; awaiting final CI and judge",
+  "buildState": "all local generation, verifier, main build, and sequential Lean shards pass; hosted CI retry pending",
   "leanVersion": "4.23.0",
   "lakeVersion": "5.0.0",
   "countsPointer": "results/counts.json",
@@ -10,5 +10,5 @@
   "buildResult": "NorthwestTerritoriesLaw built; 33 instrument and 33 proof shards compiled sequentially; no proof escapes",
   "verifierVerdict": "PASS (independent position verifier and all Lean proof shards)",
   "judgeVerdict": "pending",
-  "updatedAt": "2026-12-11T16:50:46Z"
+  "updatedAt": "2026-12-11T17:14:13Z"
 }
