@@ -98,16 +98,27 @@ def main():
         out.append("end NorthwestTerritoriesLaw.Gen")
         (GEN / f"Index{lang.title()}.lean").write_text("\n".join(out)+"\n")
 
+    proof_units = []
+    for i, inst in enumerate(records):
+        language_weights = {lang: len(inst[lang]["rawReferences"]) for lang in ("en", "fr")}
+        total_weight = sum(language_weights.values())
+        if total_weight > PROOF_REFERENCE_LIMIT:
+            # Keep especially large bilingual acts from turning one kernel
+            # check into a long-running runner task. Each language remains a
+            # complete equality check for this instrument.
+            proof_units.extend(([(i, inst, lang)], language_weights[lang]) for lang in ("en", "fr"))
+        else:
+            proof_units.append(([(i, inst, None)], total_weight))
+
     proof_groups = []
     pending = []
     pending_weight = 0
-    for i, inst in enumerate(records):
-        weight = sum(len(inst[lang]["rawReferences"]) for lang in ("en", "fr"))
+    for unit, weight in proof_units:
         if pending and pending_weight + weight > PROOF_REFERENCE_LIMIT:
             proof_groups.append(pending)
             pending = []
             pending_weight = 0
-        pending.append((i, inst))
+        pending.extend(unit)
         pending_weight += weight
         if pending_weight >= PROOF_REFERENCE_LIMIT:
             proof_groups.append(pending)
@@ -117,15 +128,15 @@ def main():
         proof_groups.append(pending)
 
     for proof_no, group in enumerate(proof_groups):
-        starts = [i for i, _ in group]
+        starts = [i for i, _, _ in group]
         instrument_groups = sorted({i // GROUP for i in starts})
         out = ["import Gen.IndexEn", "import Gen.IndexFr",
                *[f"import Gen.Instruments{group_no:03d}" for group_no in instrument_groups],
                "set_option maxRecDepth 8192", "set_option maxHeartbeats 0",
                "namespace NorthwestTerritoriesLaw.Gen"]
-        for i, inst in group:
+        for i, inst, language in group:
             name = f"i{i:04d}"
-            for lang in ("en", "fr"):
+            for lang in (language,) if language is not None else ("en", "fr"):
                 out.append(f"theorem check_{lang}_{name} : danglingReferencesAt {lang}EntryAt {lang}Refs_{name} = {lang}ExpectedDangling_{name} := by decide")
         out.append("end NorthwestTerritoriesLaw.Gen")
         (GEN / "Proofs" / f"Shard{proof_no:03d}.lean").write_text("\n".join(out)+"\n")

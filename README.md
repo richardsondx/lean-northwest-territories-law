@@ -4,7 +4,7 @@ This repository contains a bilingual Lean structure and cross-reference model of
 
 ## Build status
 
-The corpus generator, independent golden corpus, targeted model audit, independent position verifier, and core Lean build pass. All 33 instrument shards and 88 reference-proof shards pass `python3 tools/check_shards.py`; CI checks the groups in a dependency chain to keep each run bounded.
+The corpus generator, independent golden corpus, targeted model audit, independent position verifier, and core Lean build pass. All 33 instrument shards and 90 reference-proof shards pass `python3 tools/check_shards.py`; CI checks the groups in a dependency chain to keep each run bounded.
 
 Lean is pinned to 4.23.0 and Lake to 5.0.0. The project uses Lean core only and contains no `sorry` or `native_decide`.
 
@@ -26,7 +26,7 @@ Generated structural difference records: 131. Duplicate section designations wit
 
 PDF pages are classified by layout before text is read. Side-by-side pages are split using word coordinates; whole-page English or French schedules and forms are classified separately. The independent golden corpus contains hand-read cases for bilingual structure, table references, part/schedule restarts, and language-specific page layouts. See `MODEL-AUDIT.md` for its targeted raw-PDF audit and `tools/check_golden.py` for reproducible golden checks.
 
-`tools/verify_positions.py` independently rebuilds the English and French indexes and checks every stored reference position and dangling flag. `Gen/Proofs/` contains Lean theorems checking the generated dangling-reference list per instrument. `tools/check_shards.py` compiles the 33 instrument modules and 88 reference-proof shards one at a time. CI runs one reference-proof shard per matrix job with `max-parallel: 1`, then rejects prohibited proof escapes.
+`tools/verify_positions.py` independently rebuilds the English and French indexes and checks every stored reference position and dangling flag. `Gen/Proofs/` contains Lean theorems checking the generated dangling-reference list per instrument. `tools/check_shards.py` compiles the 33 instrument modules and 90 reference-proof shards one at a time. CI runs one reference-proof shard per matrix job with `max-parallel: 1`, then rejects prohibited proof escapes.
 
 ## Limits
 
