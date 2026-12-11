@@ -2,7 +2,8 @@
   "instruments": 806,
   "instrumentShards": 33,
   "directoryShardsPerLanguage": 162,
-  "proofShards": 33,
-  "instrumentsPerShard": 25,
+  "proofShards": 88,
+  "proofReferenceLimit": 600,
+  "instrumentsPerInstrumentShard": 25,
   "directoryInstrumentsPerShard": 5
 }

@@ -4,7 +4,7 @@ This repository contains a bilingual Lean structure and cross-reference model of
 
 ## Build status
 
-The corpus generator, independent golden corpus, targeted model audit, independent position verifier, and core Lean build pass. All generated Lean proof shards pass the sequential check `python3 tools/check_shards.py`.
+The corpus generator, independent golden corpus, targeted model audit, independent position verifier, and core Lean build pass. All 33 instrument shards and 88 reference-proof shards pass `python3 tools/check_shards.py`; CI checks the groups in a dependency chain to keep each run bounded.
 
 Lean is pinned to 4.23.0 and Lake to 5.0.0. The project uses Lean core only and contains no `sorry` or `native_decide`.
 
@@ -15,9 +15,9 @@ The generated inventory contains 806 instruments: 239 Acts and 567 regulations. 
 | Generated measure | English | French |
 | --- | ---: | ---: |
 | Instruments | 806 | 806 |
-| Sections | 27,625 | 27,960 |
+| Sections | 27,352 | 27,627 |
 | Subdivisions | 109,735 | 108,169 |
-| Cross-references | 22,119 | 23,183 |
+| Cross-references | 22,115 | 23,178 |
 | Lean-proved dangling references | 3,073 | 3,411 |
 
 Generated structural difference records: 131. Duplicate section designations within the same part or schedule context: 4,589. Named chapter mentions absent from the index: 7,394. These are reported as source-derived findings, not silently repaired. Full counts and fault records are in `results/counts.json` and `results/generated.json`.
@@ -26,7 +26,7 @@ Generated structural difference records: 131. Duplicate section designations wit
 
 PDF pages are classified by layout before text is read. Side-by-side pages are split using word coordinates; whole-page English or French schedules and forms are classified separately. The independent golden corpus contains hand-read cases for bilingual structure, table references, part/schedule restarts, and language-specific page layouts. See `MODEL-AUDIT.md` for its targeted raw-PDF audit and `tools/check_golden.py` for reproducible golden checks.
 
-`tools/verify_positions.py` independently rebuilds the English and French indexes and checks every stored reference position and dangling flag. `Gen/Proofs/` contains Lean theorems checking the generated dangling-reference list per instrument. `tools/check_shards.py` compiles these proof shards one at a time to limit memory. The GitHub Actions workflow runs the independent position check, builds the main Lean target, compiles proof shards sequentially, and rejects prohibited proof escapes.
+`tools/verify_positions.py` independently rebuilds the English and French indexes and checks every stored reference position and dangling flag. `Gen/Proofs/` contains Lean theorems checking the generated dangling-reference list per instrument. `tools/check_shards.py` compiles the 33 instrument modules and 88 reference-proof shards one at a time. CI preserves that order across dependent jobs and rejects prohibited proof escapes after the final proof group.
 
 ## Limits
 

@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  build:
+  prepare:
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -21,13 +21,285 @@ jobs:
         run: python3 tools/verify_positions.py
       - name: Check generated instrument shards sequentially
         run: python3 tools/check_shards.py --instruments-only
-      - name: Check generated dangling-reference proofs sequentially
-        run: python3 tools/check_shards.py --proofs-only
-      - name: Upload sequential shard diagnostics
+      - name: Upload instrument shard modules
+        uses: actions/upload-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen/Instruments*.olean
+          if-no-files-found: error
+          retention-days: 2
+
+  proofs_00:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 000–008 sequentially
+        run: python3 tools/check_shards.py --proof-start 0 --proof-end 8
+      - name: Upload proof shard log
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sequential-shard-build-log
+          name: proof-log-00
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_01:
+    needs: proofs_00
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 008–016 sequentially
+        run: python3 tools/check_shards.py --proof-start 8 --proof-end 16
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-01
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_02:
+    needs: proofs_01
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 016–024 sequentially
+        run: python3 tools/check_shards.py --proof-start 16 --proof-end 24
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-02
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_03:
+    needs: proofs_02
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 024–032 sequentially
+        run: python3 tools/check_shards.py --proof-start 24 --proof-end 32
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-03
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_04:
+    needs: proofs_03
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 032–040 sequentially
+        run: python3 tools/check_shards.py --proof-start 32 --proof-end 40
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-04
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_05:
+    needs: proofs_04
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 040–048 sequentially
+        run: python3 tools/check_shards.py --proof-start 40 --proof-end 48
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-05
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_06:
+    needs: proofs_05
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 048–056 sequentially
+        run: python3 tools/check_shards.py --proof-start 48 --proof-end 56
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-06
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_07:
+    needs: proofs_06
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 056–064 sequentially
+        run: python3 tools/check_shards.py --proof-start 56 --proof-end 64
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-07
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_08:
+    needs: proofs_07
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 064–072 sequentially
+        run: python3 tools/check_shards.py --proof-start 64 --proof-end 72
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-08
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_09:
+    needs: proofs_08
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 072–080 sequentially
+        run: python3 tools/check_shards.py --proof-start 72 --proof-end 80
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-09
+          path: results/build-log.txt
+          if-no-files-found: warn
+          retention-days: 7
+
+  proofs_10:
+    needs: proofs_09
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NorthwestTerritoriesLaw
+      - name: Download instrument shard modules
+        uses: actions/download-artifact@v4
+        with:
+          name: instrument-shard-olean-files
+          path: .lake/build/lib/lean/Gen
+      - name: Check proof shards 080–088 sequentially
+        run: python3 tools/check_shards.py --proof-start 80 --proof-end 88
+      - name: Upload proof shard log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proof-log-10
           path: results/build-log.txt
           if-no-files-found: warn
           retention-days: 7

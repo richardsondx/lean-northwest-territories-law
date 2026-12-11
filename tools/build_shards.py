@@ -10,6 +10,7 @@ DATA = ROOT / "results" / "generated.json"
 GEN = ROOT / "Gen"
 GROUP = 25
 DIRECTORY_GROUP = 5
+PROOF_REFERENCE_LIMIT = 600
 
 
 def q(s: str) -> str:
@@ -97,24 +98,45 @@ def main():
         out.append("end NorthwestTerritoriesLaw.Gen")
         (GEN / f"Index{lang.title()}.lean").write_text("\n".join(out)+"\n")
 
-    for start in range(0, len(records), GROUP):
-        group_no = start // GROUP
-        out = ["import Gen.IndexEn", "import Gen.IndexFr", f"import Gen.Instruments{group_no:03d}",
+    proof_groups = []
+    pending = []
+    pending_weight = 0
+    for i, inst in enumerate(records):
+        weight = sum(len(inst[lang]["rawReferences"]) for lang in ("en", "fr"))
+        if pending and pending_weight + weight > PROOF_REFERENCE_LIMIT:
+            proof_groups.append(pending)
+            pending = []
+            pending_weight = 0
+        pending.append((i, inst))
+        pending_weight += weight
+        if pending_weight >= PROOF_REFERENCE_LIMIT:
+            proof_groups.append(pending)
+            pending = []
+            pending_weight = 0
+    if pending:
+        proof_groups.append(pending)
+
+    for proof_no, group in enumerate(proof_groups):
+        starts = [i for i, _ in group]
+        instrument_groups = sorted({i // GROUP for i in starts})
+        out = ["import Gen.IndexEn", "import Gen.IndexFr",
+               *[f"import Gen.Instruments{group_no:03d}" for group_no in instrument_groups],
                "set_option maxRecDepth 8192", "set_option maxHeartbeats 0",
                "namespace NorthwestTerritoriesLaw.Gen"]
-        for i, inst in enumerate(records[start:start+GROUP], start):
+        for i, inst in group:
             name = f"i{i:04d}"
             for lang in ("en", "fr"):
                 out.append(f"theorem check_{lang}_{name} : danglingReferencesAt {lang}EntryAt {lang}Refs_{name} = {lang}ExpectedDangling_{name} := by decide")
         out.append("end NorthwestTerritoriesLaw.Gen")
-        (GEN / "Proofs" / f"Shard{group_no:03d}.lean").write_text("\n".join(out)+"\n")
+        (GEN / "Proofs" / f"Shard{proof_no:03d}.lean").write_text("\n".join(out)+"\n")
 
     root = ["import Gen.IndexEn", "import Gen.IndexFr", "namespace NorthwestTerritoriesLaw.Gen",
             "end NorthwestTerritoriesLaw.Gen"]
     (GEN / "Basic.lean").write_text("\n".join(root)+"\n")
     meta = {"instruments": len(records), "instrumentShards": len(instrument_modules),
             "directoryShardsPerLanguage": len(range(0, len(records), DIRECTORY_GROUP)),
-            "proofShards": len(instrument_modules), "instrumentsPerShard": GROUP,
+            "proofShards": len(proof_groups), "proofReferenceLimit": PROOF_REFERENCE_LIMIT,
+            "instrumentsPerInstrumentShard": GROUP,
             "directoryInstrumentsPerShard": DIRECTORY_GROUP}
     (ROOT / "results" / "shards.json").write_text(json.dumps(meta, indent=2)+"\n")
     print(json.dumps(meta))

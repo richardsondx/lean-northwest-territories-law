@@ -1,57 +1,40 @@
 import Gen.IndexEn
 import Gen.IndexFr
-import Gen.Instruments012
+import Gen.Instruments003
+import Gen.Instruments004
 set_option maxRecDepth 8192
 set_option maxHeartbeats 0
 namespace NorthwestTerritoriesLaw.Gen
-theorem check_en_i0300 : danglingReferencesAt enEntryAt enRefs_i0300 = enExpectedDangling_i0300 := by decide
-theorem check_fr_i0300 : danglingReferencesAt frEntryAt frRefs_i0300 = frExpectedDangling_i0300 := by decide
-theorem check_en_i0301 : danglingReferencesAt enEntryAt enRefs_i0301 = enExpectedDangling_i0301 := by decide
-theorem check_fr_i0301 : danglingReferencesAt frEntryAt frRefs_i0301 = frExpectedDangling_i0301 := by decide
-theorem check_en_i0302 : danglingReferencesAt enEntryAt enRefs_i0302 = enExpectedDangling_i0302 := by decide
-theorem check_fr_i0302 : danglingReferencesAt frEntryAt frRefs_i0302 = frExpectedDangling_i0302 := by decide
-theorem check_en_i0303 : danglingReferencesAt enEntryAt enRefs_i0303 = enExpectedDangling_i0303 := by decide
-theorem check_fr_i0303 : danglingReferencesAt frEntryAt frRefs_i0303 = frExpectedDangling_i0303 := by decide
-theorem check_en_i0304 : danglingReferencesAt enEntryAt enRefs_i0304 = enExpectedDangling_i0304 := by decide
-theorem check_fr_i0304 : danglingReferencesAt frEntryAt frRefs_i0304 = frExpectedDangling_i0304 := by decide
-theorem check_en_i0305 : danglingReferencesAt enEntryAt enRefs_i0305 = enExpectedDangling_i0305 := by decide
-theorem check_fr_i0305 : danglingReferencesAt frEntryAt frRefs_i0305 = frExpectedDangling_i0305 := by decide
-theorem check_en_i0306 : danglingReferencesAt enEntryAt enRefs_i0306 = enExpectedDangling_i0306 := by decide
-theorem check_fr_i0306 : danglingReferencesAt frEntryAt frRefs_i0306 = frExpectedDangling_i0306 := by decide
-theorem check_en_i0307 : danglingReferencesAt enEntryAt enRefs_i0307 = enExpectedDangling_i0307 := by decide
-theorem check_fr_i0307 : danglingReferencesAt frEntryAt frRefs_i0307 = frExpectedDangling_i0307 := by decide
-theorem check_en_i0308 : danglingReferencesAt enEntryAt enRefs_i0308 = enExpectedDangling_i0308 := by decide
-theorem check_fr_i0308 : danglingReferencesAt frEntryAt frRefs_i0308 = frExpectedDangling_i0308 := by decide
-theorem check_en_i0309 : danglingReferencesAt enEntryAt enRefs_i0309 = enExpectedDangling_i0309 := by decide
-theorem check_fr_i0309 : danglingReferencesAt frEntryAt frRefs_i0309 = frExpectedDangling_i0309 := by decide
-theorem check_en_i0310 : danglingReferencesAt enEntryAt enRefs_i0310 = enExpectedDangling_i0310 := by decide
-theorem check_fr_i0310 : danglingReferencesAt frEntryAt frRefs_i0310 = frExpectedDangling_i0310 := by decide
-theorem check_en_i0311 : danglingReferencesAt enEntryAt enRefs_i0311 = enExpectedDangling_i0311 := by decide
-theorem check_fr_i0311 : danglingReferencesAt frEntryAt frRefs_i0311 = frExpectedDangling_i0311 := by decide
-theorem check_en_i0312 : danglingReferencesAt enEntryAt enRefs_i0312 = enExpectedDangling_i0312 := by decide
-theorem check_fr_i0312 : danglingReferencesAt frEntryAt frRefs_i0312 = frExpectedDangling_i0312 := by decide
-theorem check_en_i0313 : danglingReferencesAt enEntryAt enRefs_i0313 = enExpectedDangling_i0313 := by decide
-theorem check_fr_i0313 : danglingReferencesAt frEntryAt frRefs_i0313 = frExpectedDangling_i0313 := by decide
-theorem check_en_i0314 : danglingReferencesAt enEntryAt enRefs_i0314 = enExpectedDangling_i0314 := by decide
-theorem check_fr_i0314 : danglingReferencesAt frEntryAt frRefs_i0314 = frExpectedDangling_i0314 := by decide
-theorem check_en_i0315 : danglingReferencesAt enEntryAt enRefs_i0315 = enExpectedDangling_i0315 := by decide
-theorem check_fr_i0315 : danglingReferencesAt frEntryAt frRefs_i0315 = frExpectedDangling_i0315 := by decide
-theorem check_en_i0316 : danglingReferencesAt enEntryAt enRefs_i0316 = enExpectedDangling_i0316 := by decide
-theorem check_fr_i0316 : danglingReferencesAt frEntryAt frRefs_i0316 = frExpectedDangling_i0316 := by decide
-theorem check_en_i0317 : danglingReferencesAt enEntryAt enRefs_i0317 = enExpectedDangling_i0317 := by decide
-theorem check_fr_i0317 : danglingReferencesAt frEntryAt frRefs_i0317 = frExpectedDangling_i0317 := by decide
-theorem check_en_i0318 : danglingReferencesAt enEntryAt enRefs_i0318 = enExpectedDangling_i0318 := by decide
-theorem check_fr_i0318 : danglingReferencesAt frEntryAt frRefs_i0318 = frExpectedDangling_i0318 := by decide
-theorem check_en_i0319 : danglingReferencesAt enEntryAt enRefs_i0319 = enExpectedDangling_i0319 := by decide
-theorem check_fr_i0319 : danglingReferencesAt frEntryAt frRefs_i0319 = frExpectedDangling_i0319 := by decide
-theorem check_en_i0320 : danglingReferencesAt enEntryAt enRefs_i0320 = enExpectedDangling_i0320 := by decide
-theorem check_fr_i0320 : danglingReferencesAt frEntryAt frRefs_i0320 = frExpectedDangling_i0320 := by decide
-theorem check_en_i0321 : danglingReferencesAt enEntryAt enRefs_i0321 = enExpectedDangling_i0321 := by decide
-theorem check_fr_i0321 : danglingReferencesAt frEntryAt frRefs_i0321 = frExpectedDangling_i0321 := by decide
-theorem check_en_i0322 : danglingReferencesAt enEntryAt enRefs_i0322 = enExpectedDangling_i0322 := by decide
-theorem check_fr_i0322 : danglingReferencesAt frEntryAt frRefs_i0322 = frExpectedDangling_i0322 := by decide
-theorem check_en_i0323 : danglingReferencesAt enEntryAt enRefs_i0323 = enExpectedDangling_i0323 := by decide
-theorem check_fr_i0323 : danglingReferencesAt frEntryAt frRefs_i0323 = frExpectedDangling_i0323 := by decide
-theorem check_en_i0324 : danglingReferencesAt enEntryAt enRefs_i0324 = enExpectedDangling_i0324 := by decide
-theorem check_fr_i0324 : danglingReferencesAt frEntryAt frRefs_i0324 = frExpectedDangling_i0324 := by decide
+theorem check_en_i0099 : danglingReferencesAt enEntryAt enRefs_i0099 = enExpectedDangling_i0099 := by decide
+theorem check_fr_i0099 : danglingReferencesAt frEntryAt frRefs_i0099 = frExpectedDangling_i0099 := by decide
+theorem check_en_i0100 : danglingReferencesAt enEntryAt enRefs_i0100 = enExpectedDangling_i0100 := by decide
+theorem check_fr_i0100 : danglingReferencesAt frEntryAt frRefs_i0100 = frExpectedDangling_i0100 := by decide
+theorem check_en_i0101 : danglingReferencesAt enEntryAt enRefs_i0101 = enExpectedDangling_i0101 := by decide
+theorem check_fr_i0101 : danglingReferencesAt frEntryAt frRefs_i0101 = frExpectedDangling_i0101 := by decide
+theorem check_en_i0102 : danglingReferencesAt enEntryAt enRefs_i0102 = enExpectedDangling_i0102 := by decide
+theorem check_fr_i0102 : danglingReferencesAt frEntryAt frRefs_i0102 = frExpectedDangling_i0102 := by decide
+theorem check_en_i0103 : danglingReferencesAt enEntryAt enRefs_i0103 = enExpectedDangling_i0103 := by decide
+theorem check_fr_i0103 : danglingReferencesAt frEntryAt frRefs_i0103 = frExpectedDangling_i0103 := by decide
+theorem check_en_i0104 : danglingReferencesAt enEntryAt enRefs_i0104 = enExpectedDangling_i0104 := by decide
+theorem check_fr_i0104 : danglingReferencesAt frEntryAt frRefs_i0104 = frExpectedDangling_i0104 := by decide
+theorem check_en_i0105 : danglingReferencesAt enEntryAt enRefs_i0105 = enExpectedDangling_i0105 := by decide
+theorem check_fr_i0105 : danglingReferencesAt frEntryAt frRefs_i0105 = frExpectedDangling_i0105 := by decide
+theorem check_en_i0106 : danglingReferencesAt enEntryAt enRefs_i0106 = enExpectedDangling_i0106 := by decide
+theorem check_fr_i0106 : danglingReferencesAt frEntryAt frRefs_i0106 = frExpectedDangling_i0106 := by decide
+theorem check_en_i0107 : danglingReferencesAt enEntryAt enRefs_i0107 = enExpectedDangling_i0107 := by decide
+theorem check_fr_i0107 : danglingReferencesAt frEntryAt frRefs_i0107 = frExpectedDangling_i0107 := by decide
+theorem check_en_i0108 : danglingReferencesAt enEntryAt enRefs_i0108 = enExpectedDangling_i0108 := by decide
+theorem check_fr_i0108 : danglingReferencesAt frEntryAt frRefs_i0108 = frExpectedDangling_i0108 := by decide
+theorem check_en_i0109 : danglingReferencesAt enEntryAt enRefs_i0109 = enExpectedDangling_i0109 := by decide
+theorem check_fr_i0109 : danglingReferencesAt frEntryAt frRefs_i0109 = frExpectedDangling_i0109 := by decide
+theorem check_en_i0110 : danglingReferencesAt enEntryAt enRefs_i0110 = enExpectedDangling_i0110 := by decide
+theorem check_fr_i0110 : danglingReferencesAt frEntryAt frRefs_i0110 = frExpectedDangling_i0110 := by decide
+theorem check_en_i0111 : danglingReferencesAt enEntryAt enRefs_i0111 = enExpectedDangling_i0111 := by decide
+theorem check_fr_i0111 : danglingReferencesAt frEntryAt frRefs_i0111 = frExpectedDangling_i0111 := by decide
+theorem check_en_i0112 : danglingReferencesAt enEntryAt enRefs_i0112 = enExpectedDangling_i0112 := by decide
+theorem check_fr_i0112 : danglingReferencesAt frEntryAt frRefs_i0112 = frExpectedDangling_i0112 := by decide
+theorem check_en_i0113 : danglingReferencesAt enEntryAt enRefs_i0113 = enExpectedDangling_i0113 := by decide
+theorem check_fr_i0113 : danglingReferencesAt frEntryAt frRefs_i0113 = frExpectedDangling_i0113 := by decide
+theorem check_en_i0114 : danglingReferencesAt enEntryAt enRefs_i0114 = enExpectedDangling_i0114 := by decide
+theorem check_fr_i0114 : danglingReferencesAt frEntryAt frRefs_i0114 = frExpectedDangling_i0114 := by decide
 end NorthwestTerritoriesLaw.Gen
