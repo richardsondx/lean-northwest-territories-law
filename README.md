@@ -26,7 +26,7 @@ Generated structural difference records: 131. Duplicate section designations wit
 
 PDF pages are classified by layout before text is read. Side-by-side pages are split using word coordinates; whole-page English or French schedules and forms are classified separately. The independent golden corpus contains hand-read cases for bilingual structure, table references, part/schedule restarts, and language-specific page layouts. See `MODEL-AUDIT.md` for its targeted raw-PDF audit and `tools/check_golden.py` for reproducible golden checks.
 
-`tools/verify_positions.py` independently rebuilds the English and French indexes and checks every stored reference position and dangling flag. `Gen/Proofs/` contains Lean theorems checking the generated dangling-reference list per instrument. `tools/check_shards.py` compiles the 33 instrument modules and 88 reference-proof shards one at a time. CI preserves that order across dependent jobs and rejects prohibited proof escapes after the final proof group.
+`tools/verify_positions.py` independently rebuilds the English and French indexes and checks every stored reference position and dangling flag. `Gen/Proofs/` contains Lean theorems checking the generated dangling-reference list per instrument. `tools/check_shards.py` compiles the 33 instrument modules and 88 reference-proof shards one at a time. CI runs one reference-proof shard per matrix job with `max-parallel: 1`, then rejects prohibited proof escapes.
 
 ## Limits
 
