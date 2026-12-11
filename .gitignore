@@ -1,0 +1,10 @@
+.lake/
+__pycache__/
+*.py[cod]
+src-data/
+src-data/pdfs/
+src-data/layout/
+src-data/download-manifest.json
+source-catalogue.json
+source-pdf-*.json
+source-inventory.json

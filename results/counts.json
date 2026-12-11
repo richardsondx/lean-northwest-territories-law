@@ -1,0 +1,62 @@
+{
+  "byLanguage": {
+    "en": 806,
+    "fr": 806
+  },
+  "byKind": {
+    "Regulation": 567,
+    "Act": 239
+  },
+  "sections": {
+    "en": 27352,
+    "fr": 27627
+  },
+  "subdivisions": {
+    "en": 109735,
+    "fr": 108169
+  },
+  "references": {
+    "en": 22115,
+    "fr": 23178
+  },
+  "faults": {
+    "duplicates": 4589,
+    "structuralDifferences": 131,
+    "namedChaptersNotInIndex": 7394
+  },
+  "pageModes": {
+    "side-by-side": 13438,
+    "single-column-or-sparse": 1052,
+    "single-language-wide": 2510
+  },
+  "pageSplitClasses": {
+    "no-extractable-text": 687,
+    "wide-page-language-ambiguous": 1,
+    "word-centre-on-gutter": 861,
+    "sparse-page-language-ambiguous": 20
+  },
+  "sourcePathClasses": {
+    "legacy_legislation": 708,
+    "documents_no_typed_suffix": 98
+  },
+  "generationErrors": 0,
+  "danglingReferences": {
+    "en": 3073,
+    "fr": 3411
+  },
+  "referencesByKind": {
+    "en": {
+      "internal": 17894,
+      "external": 4221
+    },
+    "fr": {
+      "internal": 18817,
+      "external": 4361
+    }
+  },
+  "referencesByBlock": {
+    "operative": 45267,
+    "table": 26
+  },
+  "totalInstruments": 806
+}

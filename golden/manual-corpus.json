@@ -1,0 +1,504 @@
+{
+  "corpus": "nwt-structure-golden-manual-v1",
+  "authoring_method": "Hand-recorded directly from official GNWT PDFs; independent of any generator or extracted corpus.",
+  "instruments": [
+    {
+      "id": "adoption-act",
+      "title_en": "Adoption Act",
+      "title_fr": "Loi sur l'adoption",
+      "source_pdf": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/adoption/adoption.a.pdf",
+      "local_source_used": "/tmp/nwt-adoption.a.pdf",
+      "pages": 64,
+      "bilingual_layout": "side_by_side_body",
+      "sections": [
+        {
+          "context": "body",
+          "label": "1",
+          "en_heading": "Definitions",
+          "fr_heading": "Définitions",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "2",
+          "en_heading": "Purposes of Act",
+          "fr_heading": "Objectifs de la Loi"
+        },
+        {
+          "context": "body",
+          "label": "3",
+          "en_heading": "Best interests of the child",
+          "fr_heading": "Intérêt supérieur de l’enfant"
+        },
+        {
+          "context": "body",
+          "label": "4",
+          "en_heading": "Pre-birth information",
+          "fr_heading": "Renseignements prénatals",
+          "part_context": "Part I"
+        },
+        {
+          "context": "body",
+          "label": "5",
+          "en_heading": "Who may petition to adopt",
+          "fr_heading": "Requête d’adoption",
+          "subsections": [
+            "(1)",
+            "(2)"
+          ],
+          "part_context": "Part I"
+        },
+        {
+          "context": "body",
+          "label": "6",
+          "en_heading": "Prohibition on placement without approval or notice",
+          "fr_heading": "Approbation ou avis du directeur obligatoire",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)",
+            "(5)",
+            "(6)",
+            "(7)"
+          ],
+          "part_context": "Part I"
+        },
+        {
+          "context": "body",
+          "label": "7",
+          "en_heading": "Application for Director’s approval",
+          "fr_heading": "Demande d’autorisation",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)",
+            "(5)",
+            "(6)",
+            "(7)",
+            "(8)",
+            "(9)",
+            "(10)",
+            "(10.1)",
+            "(10.2)",
+            "(11)",
+            "(12)",
+            "(13)",
+            "(14)",
+            "(15)",
+            "(16)"
+          ],
+          "part_context": "Part I"
+        },
+        {
+          "context": "body",
+          "label": "10",
+          "en_heading": "Consent of parent to adoption",
+          "fr_heading": "Consentement du père ou de la mère",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)"
+          ],
+          "part_context": "Part I"
+        },
+        {
+          "context": "body",
+          "label": "45",
+          "part_context": "Part II",
+          "en_heading": "Certified copies of court documents and material",
+          "fr_heading": "Copies certifiées conformes des archives judiciaires et des documents connexes",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)",
+            "(5)",
+            "(6)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "46",
+          "part_context": "Part II",
+          "en_heading": "Exception",
+          "fr_heading": "Exception",
+          "subsections": [
+            "(1)",
+            "(2)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "47",
+          "part_context": "Part II",
+          "en_heading": "Application of provisions",
+          "fr_heading": "Champ d’application"
+        },
+        {
+          "context": "body",
+          "label": "48",
+          "part_context": "Part II",
+          "en_heading": "Duty of Director respecting records",
+          "fr_heading": "Devoir du directeur relativement aux dossiers",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "49",
+          "part_context": "Part III",
+          "en_heading": "Definition",
+          "fr_heading": "Définitions"
+        },
+        {
+          "context": "body",
+          "label": "77.1",
+          "part_context": "Part IV",
+          "pdf_page": 64,
+          "printed_page": 62,
+          "en_heading": "Superintendent of Child Welfare and Child Welfare Workers",
+          "fr_heading": "Protecteur de l’enfance et préposés à l’enfance",
+          "paragraphs_en": [
+            "(a)",
+            "(b)"
+          ],
+          "paragraphs_fr": [],
+          "note_fr": "The French counterpart is continuous prose without printed paragraph markers."
+        },
+        {
+          "context": "body",
+          "label": "77.2",
+          "part_context": "Part IV",
+          "pdf_page": 64,
+          "printed_page": 62,
+          "en_heading": "Section 56 and 57 duties",
+          "fr_heading": "Fonctions prévues aux articles 56 et 57",
+          "paragraphs_en": [
+            "(a)",
+            "(b)",
+            "(c)"
+          ],
+          "paragraphs_fr": [
+            "a)",
+            "b)",
+            "c)"
+          ],
+          "subparagraphs_en": {
+            "(a)": [
+              "(i)",
+              "(ii)"
+            ]
+          },
+          "subparagraphs_fr": []
+        },
+        {
+          "context": "body",
+          "label": "78",
+          "part_context": "Part IV",
+          "pdf_page": 64,
+          "printed_page": 62,
+          "en_heading": "Repealed",
+          "fr_heading": "Abrogé",
+          "subsections": [],
+          "note": "The parenthetical (8) belongs to amendment citation s.1(8)/art.1(8), not a subdivision."
+        },
+        {
+          "context": "body",
+          "label": "79",
+          "part_context": "Part IV",
+          "pdf_page": 64,
+          "printed_page": 62,
+          "en_heading": "Repealed",
+          "fr_heading": "Abrogé",
+          "subsections": [],
+          "note": "The parenthetical (8) belongs to amendment citation s.1(8)/art.1(8), not a subdivision."
+        }
+      ],
+      "major_headings_and_parts": [
+        {
+          "en": "INTERPRETATION",
+          "fr": "DÉFINITIONS",
+          "first_sections": [
+            "1",
+            "2",
+            "3"
+          ],
+          "context": "body-before-Part-I"
+        },
+        {
+          "en": "PART I — ADOPTION PROCEEDINGS",
+          "fr": "PARTIE I — PROCÉDURE D’ADOPTION",
+          "first_section": "4"
+        },
+        {
+          "en": "PART II — ADOPTION RECORDS",
+          "fr": "PARTIE II — DOSSIERS D’ADOPTION",
+          "first_section": "45"
+        },
+        {
+          "en": "PART III — ADOPTION REGISTRY",
+          "fr": "PARTIE III — BUREAU D’ENREGISTREMENT DES ADOPTIONS",
+          "first_section": "49"
+        }
+      ],
+      "amendment_history": {
+        "block_heading_en": "AMENDED BY",
+        "block_heading_fr": "MODIFIÉE PAR",
+        "contains": [
+          "SNWT 2000,c.13 / LTNO 2000, ch. 13",
+          "SNWT 2002,c.6 / LTNO 2002, ch. 6",
+          "SNWT 2023,c.7 [E] / LTNO 2023, ch. 7 [A]",
+          "SNWT 2024,c.9 / LTNO 2024, ch. 9"
+        ],
+        "classification": "cover-page amendment history; not body sections"
+      }
+    },
+    {
+      "id": "adoption-regulations",
+      "title_en": "Adoption Regulations",
+      "title_fr": "Règlement sur l’adoption",
+      "source_pdf": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/adoption/adoption.r1.pdf",
+      "local_source_used": "/tmp/nwt-adoption.r1.pdf",
+      "pages": 95,
+      "bilingual_layout": "side_by_side_body_with_language_separated_schedules",
+      "sections": [
+        {
+          "context": "body",
+          "label": "75",
+          "subsections": [],
+          "paragraphs": [
+            "(a)",
+            "(b)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "76",
+          "subsections": [
+            "(1)",
+            "(2)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "77",
+          "subsections": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)",
+            "(5)",
+            "(6)",
+            "(7)",
+            "(8)",
+            "(9)",
+            "(10)"
+          ]
+        },
+        {
+          "context": "body",
+          "label": "78"
+        },
+        {
+          "context": "body",
+          "label": "79"
+        }
+      ],
+      "schedules": [
+        {
+          "context": "schedule:A",
+          "heading_en": "SCHEDULE A",
+          "heading_fr": "ANNEXE A",
+          "items_en": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "items_fr": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "character": "fee list with dot leaders and amounts; list items are not sections"
+        },
+        {
+          "context": "schedule:B",
+          "heading_en": "SCHEDULE B",
+          "heading_fr": "ANNEXE B",
+          "forms_en": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "forms_fr": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "character": "forms; form numbers are not sections"
+        }
+      ],
+      "paragraph_case": {
+        "section": "75",
+        "paragraphs_en": [
+          "(a)",
+          "(b)"
+        ],
+        "paragraphs_fr": [
+          "a)",
+          "b)"
+        ],
+        "cross_references": [
+          "Part I of Child and Family Services Act",
+          "Part II of Child and Family Services Act",
+          "subsection 18(5) of the Act"
+        ],
+        "manual_check": "The EN and FR printed columns each contain the same section label 75 and two sibling paragraph markers; the references are in the body paragraph text, not extra sections. The Part I/II targets are in the cited Child and Family Services Act, not this regulation."
+      },
+      "layout_checks": [
+        {
+          "printed_page": "46 then blank 47",
+          "kind": "page_transition",
+          "observation": "The body ends with sections 78–79 and the printed page number 46; the next PDF page is blank, then Schedule A begins."
+        },
+        {
+          "pdf_pages": "50–51",
+          "kind": "language_separated_schedule",
+          "observation": "The English Schedule A fee list (PDF p. 50) and French Annexe A (PDF p. 51) are on separate pages; page language must be classified before any column split."
+        },
+        {
+          "pdf_pages": "52–53",
+          "kind": "language_separated_schedule",
+          "observation": "English Schedule B Form 1 (PDF p. 52) and French Annexe B Formule 1 (PDF p. 53) are separate language pages; page language must be classified before any column split."
+        }
+      ]
+    },
+    {
+      "id": "petroleum-lands-royalty-regulations",
+      "title_en": "Petroleum Lands Royalty Regulations",
+      "title_fr": "Règlement sur les redevances relatives aux terres pétrolifères et gazifères",
+      "source_pdf": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/petroleum-resources/petroleum-resources.r3.pdf",
+      "local_source_used": "src-data/pdfs/0550-petroleum-resources.r3.pdf",
+      "pages": 34,
+      "layout": "side_by_side_bilingual",
+      "repeated_section_label": {
+        "label": "1",
+        "contextual_identities": [
+          {
+            "context": "body",
+            "pdf_page": 3,
+            "label_en": "1. (1) In these regulations",
+            "label_fr": "1. (1) Les définitions qui suivent s’appliquent au présent règlement.",
+            "subsection": "(1)"
+          },
+          {
+            "context": "schedule:A",
+            "pdf_page": 22,
+            "schedule_heading_en": "SCHEDULE A (Subsection 1(1) and Schedule B)",
+            "schedule_heading_fr": "ANNEXE A (paragraphe 1(1) et annexe B)",
+            "label_en": "1. (1) Subject to items 2 to 5, allowed capital costs...",
+            "label_fr": "1. (1) Sous réserve des articles 2 à 5, les coûts en capital...",
+            "subsection": "(1)"
+          },
+          {
+            "context": "schedule:B",
+            "pdf_page": 27,
+            "schedule_heading_en": "SCHEDULE B (Subsection 1(1))",
+            "schedule_heading_fr": "ANNEXE B (paragraphe 1(1))",
+            "label_en": "1. In this Schedule",
+            "label_fr": "1. Les définitions qui suivent s’appliquent à la présente annexe :"
+          }
+        ],
+        "manual_conclusion": "The raw PDF prints section designation 1 in the body and again in Schedules A and B, with their own numbered chapeaux/subsections and distinct context headings. These are not list item 1s: Schedule A section 1(1) then introduces paragraphs (a) onward, while Schedule B section 1 defines terms used in that Schedule."
+      }
+    },
+    {
+      "id": "property-assessment-regulations",
+      "title_en": "Property Assessment Regulations",
+      "title_fr": "Règlement sur l’évaluation foncière",
+      "source_pdf": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/property-assessment-and-taxation/property-assessment-and-taxation.r4.pdf",
+      "local_source_used": "src-data/pdfs/0577-property-assessment-and-taxation.r4.pdf",
+      "pages": 37,
+      "layout": "side_by_side_body_with_language_separated_schedules",
+      "table_references": [
+        {
+          "table_context": "schedule:B",
+          "pdf_page_en": 28,
+          "pdf_page_fr": 29,
+          "heading_en": "Table 1 (Subsection 22(2))",
+          "heading_fr": "Tableau 1 [paragraphe 22(2)]",
+          "sample_row_en": "1. Crude Oil-Flow — Base Rate 31,920; Rate Per Metre of Well Depth 40.20",
+          "sample_row_fr": "1. Pétrole brut - Débit — Taux de base 31 920; Taux par mètre de profondeur 40,20",
+          "classification": "The table heading carries a subsection reference; row label 1 is a table row, not section 1."
+        },
+        {
+          "table_context": "schedule:C",
+          "pdf_page_en": 30,
+          "pdf_page_fr": 31,
+          "heading_en": "Table 1 (Paragraph 3(3)(b))",
+          "heading_fr": "Tableau 1 [alinéa 3(3)b)]",
+          "sample_row_en": "Region: Inuvik — Base Rate: $29.00/m²",
+          "sample_row_fr": "Région : Inuvik — Taux de base : 29,00 $/m²",
+          "classification": "The table heading carries a paragraph reference; table row labels 1 and 2 name columns, not section designations."
+        },
+        {
+          "table_context": "schedule:B",
+          "pdf_page_en": 28,
+          "pdf_page_fr": 29,
+          "heading_en": "Table 3 (Section 24)",
+          "heading_fr": "Tableau 3 (article 24)",
+          "classification": "A table reference to a section is recorded separately from references in ordinary running text."
+        }
+      ]
+    }
+  ],
+  "full_corpus_scan": {
+    "official_pdf_count": 806,
+    "catalogue_records": 807,
+    "catalogue_non_instrument_record": "Complete List of Acts; excluded from the law instrument PDFs",
+    "text_extraction": "Poppler pdftotext -layout run over each of the 806 official PDFs; 806 non-empty text outputs and zero command failures were observed.",
+    "search_method": "Case-insensitive anchored-line search over every extracted file. Queries: ^\\s*(?:RELATED PROVISIONS?|DISPOSITIONS CONNEXES)\\b; ^\\s*(?:AMENDMENTS? NOT IN FORCE|MODIFICATIONS? NON EN VIGUEUR)\\b; ^\\s*(?:HISTORICAL NOTE|NOTE HISTORIQUE)\\b.",
+    "heading_hits": {
+      "related_provisions": 0,
+      "amendments_not_in_force": 0,
+      "historical_note": 0
+    },
+    "absence_finding": "None of these three exact bilingual headings appears in the searchable text extracted from the 806 official PDFs. The project should not invent or populate these block types from this corpus.",
+    "search_limit": "This was a text-layer search, not OCR of image-only pages. The absence finding applies to searchable PDF text; pages with no text layer would require visual review."
+  },
+  "required_cases_not_present": []
+}

@@ -1,0 +1,36 @@
+{
+  "independent_layout_audit": true,
+  "tool_used_on_raw_pdf": "Poppler pdftotext -bbox; coordinate output was split by x-position before line assembly",
+  "page_size_pt": {"width": 612, "height": 792},
+  "horizontal_split_pt": 306,
+  "assignment": "Assign a whole word to the language column by its x-center, then assemble lines within that language. Do not cut a word at x=306. The body gutter is generally between the English and French columns, but some line-ending words reach the gutter.",
+  "pdfs": [
+    {
+      "instrument": "Adoption Act",
+      "source_pdf": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/adoption/adoption.a.pdf",
+      "sha256": "8c18128a25de47fcbb1898d0b24098624ef12449c111d2a7a32e99d48b4d192c",
+      "pdf_pages": 64,
+      "layout_by_pdf_page": [
+        {"pages": "1", "mode": "bilingual side-by-side cover"},
+        {"pages": "2", "mode": "blank"},
+        {"pages": "3-64", "mode": "bilingual side-by-side text"}
+      ],
+      "manual_structural_pair_check": "The bilingual table-of-contents rows, Part I/II/III headings, and selected body labels listed in manual-corpus.json were checked against both printed columns. The Act continues numbering across Parts (s. 45 begins Part II; s. 49 begins Part III)."
+    },
+    {
+      "instrument": "Adoption Regulations",
+      "source_pdf": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/adoption/adoption.r1.pdf",
+      "sha256": "1c70204b52894c3473443cc107b0ce79472ef2c84bfb77dd8b5521e283d120b2",
+      "pdf_pages": 95,
+      "layout_by_pdf_page": [
+        {"pages": "1", "mode": "bilingual side-by-side cover"},
+        {"pages": "2", "mode": "blank"},
+        {"pages": "3-48", "mode": "bilingual side-by-side body"},
+        {"pages": "49", "mode": "blank"},
+        {"pages": "50-95", "mode": "language-separated schedules and forms; classify each page's language before any column split"}
+      ],
+      "manual_layout_check": "PDF pages 50 and 51 are Schedule A / Annexe A respectively; pages 52 and 53 are Schedule B Form 1 / Annexe B Formule 1. These pages carry one language across the page width, not two side-by-side columns."
+    }
+  ],
+  "failure_class_found": "Language-separated schedule/form pages inside an otherwise side-by-side bilingual instrument. A uniform page-level two-column split misreads or loses these pages."
+}

@@ -11,12 +11,16 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1
         with:
           build-args: NorthwestTerritoriesLaw
+      - name: Verify generated positions independently
+        run: python3 tools/verify_positions.py
+      - name: Check generated dangling-reference proofs sequentially
+        run: python3 tools/check_shards.py
       - name: Reject prohibited proof escapes
         run: |
           if grep -R -n -E '\bsorry\b|native_decide' --include='*.lean' .; then
