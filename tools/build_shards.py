@@ -11,6 +11,15 @@ GEN = ROOT / "Gen"
 GROUP = 25
 DIRECTORY_GROUP = 5
 PROOF_REFERENCE_LIMIT = 600
+# A single `decide` over more references than this in one theorem killed
+# the hosted CI runner for the Business Corporations Act (473 English and
+# 456 French references; the largest runner-verified single theorem is
+# 438). Above this threshold the generator emits chunk theorems over
+# slices of the reference array, joined by the kernel lemma
+# `danglingReferencesAt_append` in NorthwestTerritoriesLaw/Basic.lean.
+# The published check keeps its whole-instrument form and name.
+PROOF_CHUNK_THRESHOLD = 440
+PROOF_CHUNK_SIZE = 60
 
 
 def q(s: str) -> str:
@@ -137,7 +146,29 @@ def main():
         for i, inst, language in group:
             name = f"i{i:04d}"
             for lang in (language,) if language is not None else ("en", "fr"):
-                out.append(f"theorem check_{lang}_{name} : danglingReferencesAt {lang}EntryAt {lang}Refs_{name} = {lang}ExpectedDangling_{name} := by decide")
+                refs = inst[lang]["rawReferences"]
+                if len(refs) > PROOF_CHUNK_THRESHOLD:
+                    bounds = [(s, min(s + PROOF_CHUNK_SIZE, len(refs)))
+                              for s in range(0, len(refs), PROOF_CHUNK_SIZE)]
+                    for ci, (a, b) in enumerate(bounds):
+                        chunk_dangling = [r for r in refs[a:b] if r["dangling"]]
+                        out.append(
+                            f"theorem check_{lang}_{name}_part{ci} : danglingReferencesAt {lang}EntryAt "
+                            f"({lang}Refs_{name}.extract {a} {b}) = "
+                            f"{arr([lean_ref(r) for r in chunk_dangling])} := by decide")
+                    split_expr = f"{lang}Refs_{name}.extract {bounds[0][0]} {bounds[0][1]}"
+                    for a, b in bounds[1:]:
+                        split_expr = f"({split_expr}) ++ ({lang}Refs_{name}.extract {a} {b})"
+                    parts = ", ".join(f"check_{lang}_{name}_part{ci}" for ci in range(len(bounds)))
+                    out.append(
+                        f"theorem check_{lang}_{name} : danglingReferencesAt {lang}EntryAt "
+                        f"{lang}Refs_{name} = {lang}ExpectedDangling_{name} := by")
+                    out.append(f"  have hsplit : {lang}Refs_{name} = {split_expr} := by decide")
+                    out.append("  rw [hsplit]")
+                    out.append(f"  simp only [danglingReferencesAt_append, {parts}]")
+                    out.append("  decide")
+                else:
+                    out.append(f"theorem check_{lang}_{name} : danglingReferencesAt {lang}EntryAt {lang}Refs_{name} = {lang}ExpectedDangling_{name} := by decide")
         out.append("end NorthwestTerritoriesLaw.Gen")
         (GEN / "Proofs" / f"Shard{proof_no:03d}.lean").write_text("\n".join(out)+"\n")
 

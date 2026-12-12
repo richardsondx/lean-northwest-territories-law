@@ -114,6 +114,16 @@ def danglingReferences (directory : Array InstrumentIndexEntry)
     (refs : Array Reference) : Array Reference :=
   danglingReferencesAt (fun pos => directory[pos]?) refs
 
+/-- The dangling-reference check distributes over array append. This
+lets a large instrument's proof be checked in chunks: each chunk is a
+separate `decide` over a slice of the references, and this lemma joins
+the chunk results into the whole-instrument result. -/
+theorem danglingReferencesAt_append (entryAt : Nat → Option InstrumentIndexEntry)
+    (xs ys : Array Reference) :
+    danglingReferencesAt entryAt (xs ++ ys) =
+      danglingReferencesAt entryAt xs ++ danglingReferencesAt entryAt ys :=
+  Array.filter_append (by simp [Array.size_append])
+
 def duplicateDesignations (sections : Array Section) : Array SectionIdentity :=
   ((List.range sections.size).filterMap fun i =>
     match sections[i]? with
