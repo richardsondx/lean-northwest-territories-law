@@ -1,0 +1,8 @@
+{
+ "seed": 20261214,
+ "method": "Pool: references recorded as external whose target instrument is in this corpus and is not the citing instrument (8,482 of 8,582 external references; the other 100 name instruments outside the corpus and are in the dangling lists). For each pool row the index decides whether the recorded target section or part exists. A would-resolve row is a sound external citation: its target is in the corpus and present, so it is correctly absent from the dangling lists. The pool rows that do not resolve are external citations to in-corpus instruments whose target section or part is absent; they are already inside the proved dangling lists. Population figures are exact recomputations; the seeded sample of 100 is the published spot-check. The other inverse direction cannot be measured from these records: an internal citation whose citing text names another instrument needs the citing text, which the generated records do not carry. That limit is stated in the README.",
+ "poolSize": 8482,
+ "poolWouldResolve": 7631,
+ "sampleSize": 100,
+ "sampleWouldResolve": 85
+}

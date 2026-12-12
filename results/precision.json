@@ -1,0 +1,29 @@
+{
+ "seed": 20261212,
+ "method": "Stratified seeded sample of extracted references (50 per language-by-kind stratum). Each record is checked against the independently rebuilt index: the stored target position points at a section or part whose context and label equal the recorded target, the kind is consistent with the target identity, and the stored dangling flag matches the recomputed resolution. This measures record accuracy against the index. It does not measure extraction precision against the source PDFs; the generated records carry no citing text, and PDF extraction is covered by the model audit.",
+ "judged": 200,
+ "truePositives": 200,
+ "precision": 1.0,
+ "byStratum": {
+  "en-internal": {
+   "true": 50,
+   "n": 50,
+   "precision": 1.0
+  },
+  "en-external": {
+   "true": 50,
+   "n": 50,
+   "precision": 1.0
+  },
+  "fr-internal": {
+   "true": 50,
+   "n": 50,
+   "precision": 1.0
+  },
+  "fr-external": {
+   "true": 50,
+   "n": 50,
+   "precision": 1.0
+  }
+ }
+}

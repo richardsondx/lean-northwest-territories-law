@@ -1,0 +1,17 @@
+{
+ "seed": 20261213,
+ "method": "Every dangling reference is classified by recomputation against the rebuilt index: target instrument outside the corpus, target instrument mismatch, target part absent, or target section absent. Population counts are exact; the seeded sample of 200 is the published spot-check of the classification.",
+ "population": {
+  "en:target-instrument-outside-corpus": 49,
+  "en:target-section-absent": 2736,
+  "en:target-part-absent": 288,
+  "fr:target-section-absent": 3032,
+  "fr:target-instrument-outside-corpus": 51,
+  "fr:target-part-absent": 328
+ },
+ "sampleSize": 200,
+ "sampleClasses": {
+  "target-section-absent": 178,
+  "target-part-absent": 22
+ }
+}

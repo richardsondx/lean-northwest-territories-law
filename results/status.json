@@ -1,14 +1,1 @@
-{
-  "slug": "lean-northwest-territories-law",
-  "repo": "https://github.com/richardsondx/lean-northwest-territories-law",
-  "claimIssue": "https://github.com/richardsondx/lean-canadian-law/issues/250",
-  "buildState": "local validation passes; fresh hosted 90-shard workflow pending",
-  "leanVersion": "4.23.0",
-  "lakeVersion": "5.0.0",
-  "countsPointer": "results/counts.json",
-  "shardCount": 90,
-  "buildResult": "NorthwestTerritoriesLaw built; 33 instrument shards and all 90 reference-proof shards compiled sequentially; no proof escapes",
-  "verifierVerdict": "PASS (independent position verifier and all 90 Lean proof shards)",
-  "judgeVerdict": "PASS at prior commit 1914ef3; final review required for regenerated shard layout",
-  "updatedAt": "2026-12-11T22:10:00Z"
-}
+{"buildResult":"NorthwestTerritoriesLaw built; 33 instrument shards and all 90 reference-proof shards compiled sequentially; no proof escapes; CI run 49012542157 on 60ff59e completed success (prepare, all 90 proof shards, escapes)","buildState":"complete","claimIssue":"https://github.com/richardsondx/lean-canadian-law/issues/250","countsPointer":"results/counts.json","judgeVerdict":"COMPLETE at 60ff59e (independent judge, Dec 12, 2026; VERIFICATION.md)","jurisdiction":"northwest-territories","lakeVersion":"5.0.0","leanVersion":"4.23.0","repo":"https://github.com/richardsondx/lean-northwest-territories-law","shardCount":90,"slug":"lean-northwest-territories-law","updatedAt":"2026-12-12T20:26:46Z","verifierVerdict":"PASS (independent recount of all 45,293 references; every stored dangling flag and every counts.json figure matched; VERIFICATION.md)"}

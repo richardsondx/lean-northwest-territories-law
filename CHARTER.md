@@ -18,4 +18,5 @@ The run is complete only when every in-scope instrument is represented in both l
 
 - Claim: https://github.com/richardsondx/lean-canadian-law/issues/250
 - Target repository: https://github.com/richardsondx/lean-northwest-territories-law
-- State: build started; corpus, extraction model, verification, and CI are pending.
+- State: complete, Dec 12, 2026. Every in-scope instrument is represented in both languages, generated results and counts are committed, all shards pass, the golden corpus and the targeted model audit pass, the independent verifier and the judge have recorded verdicts in VERIFICATION.md, and CI is green on the pushed HEAD (run 49012542157 on 60ff59e, all 92 check runs success).
+- Close-out fix, Dec 12, 2026: the Business Corporations Act proof theorems are checked in 60-reference chunks joined by the `danglingReferencesAt_append` kernel lemma, because a single `decide` over either theorem killed the hosted CI runner. The published theorem statements are unchanged. See VERIFICATION.md, "The CI failure and its fix".
